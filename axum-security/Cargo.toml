@@ -1,6 +1,6 @@
 [package]
 name = "axum-security"
-version = "0.0.3"
+version = "0.0.4"
 edition = "2024"
 authors = ["Joey de Waal <dewaaljoey@gmail.com>"]
 license = "MIT"

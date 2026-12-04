@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.4](https://github.com/joeydewaal/axum-security/compare/axum-security-v0.0.3...axum-security-v0.0.4) - 2026-12-04
+
+### Other
+
+- Merge pull request #32 from joeydewaal/release-plz-2026-12-04T09-14-05Z
+- remove unused dashmap dependency
+
 ## [0.0.3](https://github.com/joeydewaal/axum-security/compare/axum-security-v0.0.2...axum-security-v0.0.3) - 2026-12-04
 
 ### Fixed
