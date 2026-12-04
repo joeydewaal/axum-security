@@ -117,7 +117,7 @@ dependencies = [
 
 [[package]]
 name = "axum-security"
-version = "0.0.3"
+version = "0.0.4"
 dependencies = [
  "axum",
  "axum-security-macros",

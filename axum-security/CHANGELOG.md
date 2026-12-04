@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.4](https://github.com/joeydewaal/axum-security/compare/axum-security-v0.0.3...axum-security-v0.0.4) - 2026-12-04
+
+### Changed
+
+- bump cookie-monster to 0.3, which uses jiff 1.x; with the `jiff` and `cookie` features enabled, only jiff 1.x is pulled in now
+
+### Removed
+
+- remove unused optional `dashmap` dependency; this also removes the implicit `dashmap` cargo feature
+
 ## [0.0.3](https://github.com/joeydewaal/axum-security/compare/axum-security-v0.0.2...axum-security-v0.0.3) - 2026-12-04
 
 ### Fixed
