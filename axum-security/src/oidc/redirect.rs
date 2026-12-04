@@ -65,10 +65,7 @@ impl<H: OidcHandler> Service<Request<Body>> for OidcRedirectService<H> {
                 Err(rejection) => return Ok(rejection.into_response()),
             };
 
-            let jar = match CookieJar::from_request_parts(&mut parts, &()).await {
-                Ok(jar) => jar,
-                Err(rejection) => return Ok(rejection.into_response()),
-            };
+            let Ok(jar) = CookieJar::from_request_parts(&mut parts, &()).await;
 
             Ok(context.on_redirect(jar, query.code, query.state).await)
         })
