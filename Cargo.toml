@@ -9,7 +9,7 @@ tokio = { version = "1.0", default-features = false }
 tower = "0.5"
 pin-project-lite = "0.2.19"
 
-cookie-monster = { version = "0.2.2", features = ["axum"] }
+cookie-monster = { version = "0.3", features = ["axum"] }
 jsonwebtoken = { version = "12.0", default-features = false }
 uuid = { version = "1.29", features = ["std"], default-features = false }
 
@@ -26,7 +26,6 @@ hmac = { version = "0.13" }
 sha2 = "0.11"
 rand = "0.10.4"
 subtle = "2.6.1"
-dashmap = "6"
 serde_json = "1.0"
 jiff = { version = "1.1", default-features = false }
 chrono = { version = "0.4", default-features = false }
