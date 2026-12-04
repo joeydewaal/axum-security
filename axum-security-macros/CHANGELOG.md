@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.3](https://github.com/joeydewaal/axum-security/compare/axum-security-macros-v0.0.2...axum-security-macros-v0.0.3) - 2026-12-04
+
+### Other
+
+- bump all dependencies
+
 ## [0.0.2](https://github.com/joeydewaal/axum-security/compare/axum-security-macros-v0.0.1...axum-security-macros-v0.0.2) - 2026-07-06
 
 ### Other
