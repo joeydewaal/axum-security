@@ -28,13 +28,13 @@ serde.workspace = true
 tokio = { workspace = true, features = ["macros", "time"] }
 tracing.workspace = true
 uuid.workspace = true
-url = "2.5.8"
+url = "2.5.9"
 serde_urlencoded = "0.7"
-tracing-subscriber = { version = "0.3.22", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
 wiremock = "0.6.5"
-reqwest = { version = "0.13.1", features = ["cookies"], default-features=false }
+reqwest = { version = "0.13.5", features = ["cookies"], default-features=false }
 sha2 = "0.11"
-base64 = "0.22"
+base64 = "0.23"
 jsonwebtoken = { workspace = true, features = ["aws_lc_rs", "use_pem"] }
 chrono = "0.4"
 jiff = { workspace = true }
