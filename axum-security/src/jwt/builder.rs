@@ -60,8 +60,10 @@ impl JwtContextBuilder {
 
     pub fn jwt_secret(self, jwt_secret: impl AsRef<[u8]>) -> Self {
         let jwt_secret = jwt_secret.as_ref();
-        self.encoding_key(EncodingKey::from_secret(jwt_secret))
-            .decoding_key(DecodingKey::from_secret(jwt_secret))
+        self.encoding_key(
+            EncodingKey::from_secret(jwt_secret).expect("JWT secret must not be empty"),
+        )
+        .decoding_key(DecodingKey::from_secret(jwt_secret).expect("JWT secret must not be empty"))
     }
 
     pub fn jwt_secret_env(self, name: &str) -> Self {
@@ -227,7 +229,7 @@ mod jwt_builder {
     #[test]
     fn encoding_key_missing() {
         let result = JwtContext::builder()
-            .decoding_key(DecodingKey::from_secret(b"test"))
+            .decoding_key(DecodingKey::from_secret(b"test").unwrap())
             .try_build::<()>();
 
         assert!(matches!(result, Err(JwtBuilderError::EncodingKeyMissing)));
@@ -236,7 +238,7 @@ mod jwt_builder {
     #[test]
     fn decoding_key_missing() {
         let result = JwtContext::builder()
-            .encoding_key(EncodingKey::from_secret(b"test"))
+            .encoding_key(EncodingKey::from_secret(b"test").unwrap())
             .try_build::<()>();
 
         assert!(matches!(result, Err(JwtBuilderError::DecodingKeyMissing)));
